@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alternatives to screen time!</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-J9G3FJZBX8"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-J9G3FJZBX8');
+</script>
+
+<body>
+    <div class="container">
+        <h1>Alternativas para tempo nas telas - Alternatives to screen time!</h1>
+        <p>Vamos trocar as telas por coisas legais?</p>
+        <p>Arraste a atividade para a imagem correspondente.</p>
+
+        <div id="score">Acertos: 0</div>
+        <div id="errors">Erros: 0</div>
+        <button id="reset">Reiniciar Jogo</button>
+
+        <div id="nomes-roupas">
+            </div>
+
+        <div id="imagens-roupas">
+            </div>
+    </div>
+
+    <script src="script.js"></script>
+    <div id="fireworks-container"></div>
+
+    <footer>
+        <p>Desenvolvido por Emerson Martani</p>
+    </footer>
+    </body>
+
+    <div id="overlay-inicio" style="position: fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.9); display:flex; justify-content:center; align-items:center; z-index:9999; flex-direction:column; color:white;">
+    <h1>Bem-vindo ao Jogo!</h1>
+    <button id="btn-iniciar" style="padding: 20px 40px; font-size: 24px; cursor: pointer; background-color: #4CAF50; color: white; border: none; border-radius: 10px; margin-top: 20px;">
+        COMEÇAR JOGO
+    </button>
+    </div>
+
+</html>
